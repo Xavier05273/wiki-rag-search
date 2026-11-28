@@ -108,7 +108,7 @@ for reference.
 
 | param | type | required | notes |
 |---|---|---|---|
-| `queries` | string[] | yes | 1-3 English keyword queries (synonyms / technical terms ok) |
+| `queries` | string[ ] | yes | 1-3 English keyword queries (synonyms / technical terms ok) |
 | `top_k` | int | no | deduplicated result count, default 15 (10-20) |
 
 Returns hits with `doc_id`, `title`, `summary`, `matched_snippets`. Multi-query mode
@@ -118,7 +118,7 @@ returns `hit_queries` for RRF attribution.
 
 | param | type | required | notes |
 |---|---|---|---|
-| `doc_ids` | int[] | yes | 1-3 doc_ids picked from `search_wikipedia` results |
+| `doc_ids` | int[ ] | yes | 1-3 doc_ids picked from `search_wikipedia` results |
 
 Returns `{doc_id, title, text, truncated}`.
 
